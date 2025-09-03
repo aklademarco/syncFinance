@@ -192,7 +192,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Aklade Marco**
 - GitHub: [@aklademarco](https://github.com/aklademarco)
-- Email: [Your Email]
+- Email: aklademarco2@gmail.com
 
 ## 🙏 Acknowledgments
 
